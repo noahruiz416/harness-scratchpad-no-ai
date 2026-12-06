@@ -1,0 +1,17 @@
+[project]
+name = "harness-scratchpad-no-ai"
+version = "0.1.0"
+description = "The following is an attempt to code up a harness for a language model by scratch. With minimal to no AI assistance. Largely for learning purposes"
+readme = "README.md"
+authors = [
+    { name = "Noah Ruiz", email = "noahruiz416@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+harness-scratchpad-no-ai = "harness_scratchpad_no_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
